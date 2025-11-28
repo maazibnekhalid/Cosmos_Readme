@@ -1,3 +1,27 @@
+### Pick latest release for your architecture from:
+```bash
+#https://go.dev/dl/
+#and replace <LATEST_RELEASE>
+sudo rm -rf /usr/local/go
+wget https://go.dev/dl/go<LATEST_RELEASE>.linux-amd64.tar.gz
+sudo tar -C /usr/local -xzf go1.23.8.linux-amd64.tar.gz
+
+echo 'export PATH=$PATH:/usr/local/go/bin' >> ~/.bashrc
+source ~/.bashrc
+```
+
+### initialize with the right chain-id 
+```bash
+gaiad init merkle --chain-id cosmoshub-4
+sudo apt install jq
+```
+
+
+### Set up state sync from here:
+
+https://polkachu.com/state_sync/cosmos
+as well as persistent peers and seed peers
+
 ### Clone Gaia and Checkout v25.1.1
 ```bash
 cd $HOME
